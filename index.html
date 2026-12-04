@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KINOVA — фильмы онлайн</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#home">KINO<span>VA</span></a>
+    <nav class="nav">
+      <a class="active" href="#home">Главная</a>
+      <a href="#trending">Фильмы</a>
+      <a href="#genres">Сериалы</a>
+      <a href="#new">Новинки</a>
+      <a href="#classics">Моя подборка</a>
+    </nav>
+    <div class="header-actions">
+      <label class="search">
+        <span>⌕</span>
+        <input id="searchInput" type="search" placeholder="Поиск фильма">
+      </label>
+      <button class="login-btn" id="loginBtn">Войти</button>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Открыть меню">☰</button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="hero-copy">
+        <span class="eyebrow">★ ФИЛЬМ НЕДЕЛИ</span>
+        <h1>DUNE: PART TWO</h1>
+        <div class="meta"><span class="rating">★ 8.5</span><span>2024</span><span>2 ч 46 мин</span><span>Фантастика · Приключения</span><span>16+</span></div>
+        <p>Пол Атрейдес объединяется с Чани и фрименами, чтобы отомстить заговорщикам, уничтожившим его семью. Перед ним встаёт выбор между любовью всей жизни и судьбой целой вселенной.</p>
+        <div class="hero-buttons">
+          <button class="primary-btn" id="watchHero">▶ Смотреть</button>
+          <button class="secondary-btn" id="addHero">＋ В подборку</button>
+        </div>
+        <div class="hero-message" id="heroMessage" aria-live="polite"></div>
+      </div>
+      <div class="hero-poster poster-dune"><span class="poster-kicker">THE SAGA CONTINUES</span><strong>DUNE<br><small>PART TWO</small></strong><span class="poster-bottom">ONLY IN THEATERS</span></div>
+    </section>
+
+    <section class="content-section" id="trending">
+      <div class="section-heading"><div><h2>В тренде</h2><p>Самое популярное на этой неделе</p></div><a href="#trending" class="all-link">Смотреть все →</a></div>
+      <div class="movie-grid" id="trendingGrid">
+        <article class="movie-card" data-title="Оппенгеймер"><div class="poster poster-oppen"><span class="score">★ 8.5</span><b>OPPENHEIMER</b></div><h3>Оппенгеймер</h3><p>2023 · Драма</p></article>
+        <article class="movie-card" data-title="Человек-паук: Паутина вселенных"><div class="poster poster-spider"><span class="score">★ 8.3</span><b>SPIDER-VERSE</b></div><h3>Человек-паук: Паутина вселенных</h3><p>2023 · Анимация</p></article>
+        <article class="movie-card" data-title="Бэтмен"><div class="poster poster-batman"><span class="score">★ 7.8</span><b>THE BATMAN</b></div><h3>Бэтмен</h3><p>2022 · Боевик</p></article>
+        <article class="movie-card" data-title="Джокер"><div class="poster poster-joker"><span class="score">★ 8.4</span><b>JOKER</b></div><h3>Джокер</h3><p>2019 · Триллер</p></article>
+        <article class="movie-card" data-title="Интерстеллар"><div class="poster poster-inter"><span class="score">★ 8.7</span><b>INTERSTELLAR</b></div><h3>Интерстеллар</h3><p>2014 · Фантастика</p></article>
+        <article class="movie-card" data-title="Дэдпул и Росомаха"><div class="poster poster-dead"><span class="score">★ 7.7</span><b>DEADPOOL<br>&amp; WOLVERINE</b></div><h3>Дэдпул и Росомаха</h3><p>2024 · Боевик</p></article>
+      </div>
+    </section>
+
+    <section class="content-section" id="genres">
+      <div class="section-heading"><div><h2>Жанры</h2></div></div>
+      <div class="genre-grid">
+        <button class="genre genre-scifi" data-genre="Фантастика"><strong>Фантастика</strong><small>142 фильма</small></button>
+        <button class="genre genre-action" data-genre="Боевики"><strong>Боевики</strong><small>320 фильмов</small></button>
+        <button class="genre genre-drama" data-genre="Драмы"><strong>Драмы</strong><small>285 фильмов</small></button>
+        <button class="genre genre-anime" data-genre="Анимация"><strong>Анимация</strong><small>97 фильмов</small></button>
+      </div>
+      <p class="genre-message" id="genreMessage" aria-live="polite"></p>
+    </section>
+
+    <section class="content-section" id="new">
+      <div class="section-heading"><div><h2>Новинки</h2><p>Свежие релизы в каталоге</p></div><a href="#new" class="all-link">Смотреть все →</a></div>
+      <div class="movie-grid">
+        <article class="movie-card" data-title="Dune: Part Two"><div class="poster poster-dune"><span class="score">★ 8.5</span><b>DUNE</b></div><h3>Dune: Part Two</h3><p>2024 · Фантастика</p></article>
+        <article class="movie-card" data-title="Джон Уик 4"><div class="poster poster-wick"><span class="score">★ 7.7</span><b>JOHN WICK</b></div><h3>Джон Уик 4</h3><p>2023 · Боевик</p></article>
+        <article class="movie-card" data-title="Дэдпул и Росомаха"><div class="poster poster-dead"><span class="score">★ 7.6</span><b>DEADPOOL</b></div><h3>Дэдпул и Росомаха</h3><p>2024 · Боевик</p></article>
+        <article class="movie-card" data-title="Барби"><div class="poster poster-barbie"><span class="score">★ 6.8</span><b>BARBIE</b></div><h3>Барби</h3><p>2023 · Комедия</p></article>
+        <article class="movie-card" data-title="Аватар: Путь воды"><div class="poster poster-avatar"><span class="score">★ 7.5</span><b>AVATAR</b></div><h3>Аватар: Путь воды</h3><p>2022 · Приключения</p></article>
+        <article class="movie-card" data-title="Оппенгеймер"><div class="poster poster-oppen"><span class="score">★ 8.5</span><b>OPPENHEIMER</b></div><h3>Оппенгеймер</h3><p>2023 · Драма</p></article>
+      </div>
+    </section>
+
+    <section class="content-section" id="classics">
+      <div class="section-heading"><div><h2>Классика Нолана</h2><p>Глубокая режиссура</p></div><a href="#classics" class="all-link">Смотреть все →</a></div>
+      <div class="movie-grid">
+        <article class="movie-card" data-title="Начало"><div class="poster poster-inception"><span class="score">★ 8.8</span><b>INCEPTION</b></div><h3>Начало</h3><p>2010 · Фантастика</p></article>
+        <article class="movie-card" data-title="Интерстеллар"><div class="poster poster-inter"><span class="score">★ 8.7</span><b>INTERSTELLAR</b></div><h3>Интерстеллар</h3><p>2014 · Фантастика</p></article>
+        <article class="movie-card" data-title="Оппенгеймер"><div class="poster poster-oppen"><span class="score">★ 8.5</span><b>OPPENHEIMER</b></div><h3>Оппенгеймер</h3><p>2023 · Драма</p></article>
+        <article class="movie-card" data-title="Бэтмен"><div class="poster poster-batman"><span class="score">★ 7.8</span><b>THE BATMAN</b></div><h3>Бэтмен</h3><p>2022 · Боевик</p></article>
+        <article class="movie-card" data-title="Джокер"><div class="poster poster-joker"><span class="score">★ 8.4</span><b>JOKER</b></div><h3>Джокер</h3><p>2019 · Триллер</p></article>
+        <article class="movie-card" data-title="Человек-паук: Паутина вселенных"><div class="poster poster-spider"><span class="score">★ 8.3</span><b>SPIDER-VERSE</b></div><h3>Человек-паук: Паутина вселенных</h3><p>2023 · Анимация</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="logo" href="#home">KINO<span>VA</span></a><div><a href="#">О сервисе</a><a href="#">Поддержка</a><a href="#">Помощь</a><a href="#">Контакты</a></div><small>© 2026 Kinova. Все права защищены.</small></footer>
+
+  <div class="modal" id="loginModal" aria-hidden="true">
+    <div class="modal-box"><button class="close-modal" id="closeModal" aria-label="Закрыть">×</button><h2>Вход в KINOVA</h2><p>Войдите, чтобы сохранять любимые фильмы.</p><input type="email" placeholder="Электронная почта"><input type="password" placeholder="Пароль"><button class="primary-btn" id="submitLogin">Продолжить</button><small id="loginMessage"></small></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
